@@ -1,8 +1,8 @@
 ﻿Install-VisualStudio `
     -PackageName 'visualstudio2026buildtools' `
     -ApplicationName 'Microsoft Visual Studio Build Tools 2026' `
-    -Url 'https://download.visualstudio.microsoft.com/download/pr/646c5a89-4d3a-4f43-985e-9c4c6771f304/ba06706688731f7b883a95d47098f2f1a0f1991a98fd9d9403569e7479305d0c/vs_BuildTools.exe' <# https://aka.ms/vs/18/stable/vs_buildtools.exe #> `
-    -Checksum 'BA06706688731F7B883A95D47098F2F1A0F1991A98FD9D9403569E7479305D0C' `
+    -Url 'https://download.visualstudio.microsoft.com/download/pr/a8fa9394-7596-49c5-908a-a6fb08c46678/e9f5196235385bebb683fc7ff0b2b6d81eee2d84272f7c2f70ba5917073260bb/vs_BuildTools.exe' <# https://aka.ms/vs/18/stable/vs_buildtools.exe #> `
+    -Checksum 'E9F5196235385BEBB683FC7FF0B2B6D81EEE2D84272F7C2F70BA5917073260BB' `
     -ChecksumType 'SHA256' `
     -InstallerTechnology 'WillowVS2017OrLater' `
     -Product 'BuildTools' `
