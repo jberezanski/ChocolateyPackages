@@ -1,8 +1,8 @@
 ﻿Install-VisualStudio `
     -PackageName 'visualstudio2026enterprise-preview' `
     -ApplicationName 'Microsoft Visual Studio Enterprise 2026 Insiders' `
-    -Url 'https://download.visualstudio.microsoft.com/download/pr/395ac8a9-5682-4315-ba47-642161816e74/228a5faec4ab4cdda66b07529cd49dbaeff991d0ab9bbc43f1f7211a7cfd6120/vs_Enterprise.exe' <# https://aka.ms/vs/18/insiders/vs_enterprise.exe #> `
-    -Checksum '228A5FAEC4AB4CDDA66B07529CD49DBAEFF991D0AB9BBC43F1F7211A7CFD6120' `
+    -Url 'https://download.visualstudio.microsoft.com/download/pr/63f0fb61-8cf7-4399-97f8-244579097e7b/6f1d432f0e58ede594ee092ba167a5acef2ce7beebe72bd7af4e3e563129155b/vs_Enterprise.exe' <# https://aka.ms/vs/18/insiders/vs_enterprise.exe #> `
+    -Checksum '6F1D432F0E58EDE594EE092BA167A5ACEF2CE7BEEBE72BD7AF4E3E563129155B' `
     -ChecksumType 'SHA256' `
     -InstallerTechnology 'WillowVS2017OrLater' `
     -Product 'Enterprise' `
