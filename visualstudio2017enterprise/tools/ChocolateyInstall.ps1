@@ -1,8 +1,8 @@
 ﻿Install-VisualStudio `
     -PackageName 'visualstudio2017enterprise' `
     -ApplicationName 'Microsoft Visual Studio Enterprise 2017' `
-    -Url 'https://download.visualstudio.microsoft.com/download/pr/15e9c549-f982-4bd3-aa51-9c284bb7853d/9158c556a1ed9d3f0029af5b9439ce2d884239792be2decc63c02d75f66f6a78/vs_Enterprise.exe' `
-    -Checksum '9158C556A1ED9D3F0029AF5B9439CE2D884239792BE2DECC63C02D75F66F6A78' `
+    -Url 'https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/25e3aee5d7e2f70147ddc916be206bfd4a07d3e5ade47f40ab38e3e1912de672/vs_Enterprise.exe' `
+    -Checksum '25E3AEE5D7E2F70147DDC916BE206BFD4A07D3E5ADE47F40AB38E3E1912DE672' `
     -ChecksumType 'SHA256' `
     -InstallerTechnology 'WillowVS2017OrLater' `
     -Product 'Enterprise' `

@@ -1,8 +1,8 @@
 ﻿Install-VisualStudio `
     -PackageName 'visualstudio2017testprofessional' `
     -ApplicationName 'Microsoft Visual Studio Test Professional 2017' `
-    -Url 'https://download.visualstudio.microsoft.com/download/pr/15e9c549-f982-4bd3-aa51-9c284bb7853d/2c8464c68f2691d2fbf6cc5492cbedfeee786fc73454234a97a7cd5c571d1c9b/vs_TestProfessional.exe' `
-    -Checksum '2C8464C68F2691D2FBF6CC5492CBEDFEEE786FC73454234A97A7CD5C571D1C9B' `
+    -Url 'https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/1a231e1eb16049a23e10bfb905019439e014df98bafd457f412fd81a39d87cac/vs_TestProfessional.exe' `
+    -Checksum '1A231E1EB16049A23E10BFB905019439E014DF98BAFD457F412FD81A39D87CAC' `
     -ChecksumType 'SHA256' `
     -InstallerTechnology 'WillowVS2017OrLater' `
     -Product 'TestProfessional' `

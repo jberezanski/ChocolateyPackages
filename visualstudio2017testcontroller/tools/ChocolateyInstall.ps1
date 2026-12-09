@@ -1,8 +1,8 @@
 ﻿Install-VisualStudio `
     -PackageName 'visualstudio2017testcontroller' `
     -ApplicationName 'Microsoft Visual Studio Test Controller 2017' `
-    -Url 'https://download.visualstudio.microsoft.com/download/pr/15e9c549-f982-4bd3-aa51-9c284bb7853d/79e156141d8881ca840ff4c0e4da9f104234e4d4583df45360d4cd937804399d/vs_TestController.exe' `
-    -Checksum '79E156141D8881CA840FF4C0E4DA9F104234E4D4583DF45360D4CD937804399D' `
+    -Url 'https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/33fbaed68fdf1a27b5ac855c303812e3756ddbc8eecc23c8d669c36e3871e57e/vs_TestController.exe' `
+    -Checksum '33FBAED68FDF1A27B5AC855C303812E3756DDBC8EECC23C8D669C36E3871E57E' `
     -ChecksumType 'SHA256' `
     -InstallerTechnology 'WillowVS2017OrLater' `
     -Product 'TestController' `

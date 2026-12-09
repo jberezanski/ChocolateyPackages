@@ -1,8 +1,8 @@
 ﻿Install-VisualStudio `
     -PackageName 'visualstudio2017sql' `
     -ApplicationName 'SQL Server Data Tools for Visual Studio 2017' `
-    -Url 'https://download.visualstudio.microsoft.com/download/pr/15e9c549-f982-4bd3-aa51-9c284bb7853d/b95d3a03f4aa858f6f0544bf9a4f0d86054255198fa60c98d3136188e22ef94d/vs_SQL.exe' `
-    -Checksum 'B95D3A03F4AA858F6F0544BF9A4F0D86054255198FA60C98D3136188E22EF94D' `
+    -Url 'https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/eb044d1ba353843092a7a4ff37c0c0ba87ebe01f605de7745e18fa8db5a466fc/vs_SQL.exe' `
+    -Checksum 'EB044D1BA353843092A7A4FF37C0C0BA87EBE01F605DE7745E18FA8DB5A466FC' `
     -ChecksumType 'SHA256' `
     -InstallerTechnology 'WillowVS2017OrLater' `
     -Product 'SQL' `
