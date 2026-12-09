@@ -1,8 +1,8 @@
 ﻿Install-VisualStudio `
     -PackageName 'visualstudio2022professional' `
     -ApplicationName 'Microsoft Visual Studio Professional 2022' `
-    -Url 'https://download.visualstudio.microsoft.com/download/pr/95995f57-8355-4ff5-8d90-a7e1669fb3b3/ca4e4ac0fe0311afeb78dda455facea5690fdd8b6a6d16dc708fb0b38dbb0354/vs_Professional.exe' <# https://aka.ms/vs/17/release/vs_professional.exe #> `
-    -Checksum 'CA4E4AC0FE0311AFEB78DDA455FACEA5690FDD8B6A6D16DC708FB0B38DBB0354' `
+    -Url 'https://download.visualstudio.microsoft.com/download/pr/b56fea77-2133-4e37-9404-fb00a1e401b8/63dbebe98ab19664eaf6e46bd1c91e1e9c0161e342b524021994c03f1330c9e6/vs_Professional.exe' <# https://aka.ms/vs/17/release/vs_professional.exe #> `
+    -Checksum '63DBEBE98AB19664EAF6E46BD1C91E1E9C0161E342B524021994C03F1330C9E6' `
     -ChecksumType 'SHA256' `
     -InstallerTechnology 'WillowVS2017OrLater' `
     -Product 'Professional' `

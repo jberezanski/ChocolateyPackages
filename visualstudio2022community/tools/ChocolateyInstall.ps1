@@ -1,8 +1,8 @@
 ﻿Install-VisualStudio `
     -PackageName 'visualstudio2022community' `
     -ApplicationName 'Microsoft Visual Studio Community 2022' `
-    -Url 'https://download.visualstudio.microsoft.com/download/pr/95995f57-8355-4ff5-8d90-a7e1669fb3b3/051dffb68c39b9a4f15b830fdae8d08dd5620369e923262c46f27e07a428a68c/vs_Community.exe' <# https://aka.ms/vs/17/release/vs_community.exe #> `
-    -Checksum '051DFFB68C39B9A4F15B830FDAE8D08DD5620369E923262C46F27E07A428A68C' `
+    -Url 'https://download.visualstudio.microsoft.com/download/pr/b56fea77-2133-4e37-9404-fb00a1e401b8/85e05bf648cc6db44a7fe7ba5c4e695f64bd7bb8da478c4bf11b132406dba6dc/vs_Community.exe' <# https://aka.ms/vs/17/release/vs_community.exe #> `
+    -Checksum '85E05BF648CC6DB44A7FE7BA5C4E695F64BD7BB8DA478C4BF11B132406DBA6DC' `
     -ChecksumType 'SHA256' `
     -InstallerTechnology 'WillowVS2017OrLater' `
     -Product 'Community' `

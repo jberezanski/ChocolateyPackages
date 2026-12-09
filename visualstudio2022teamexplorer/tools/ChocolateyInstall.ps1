@@ -1,8 +1,8 @@
 ﻿Install-VisualStudio `
     -PackageName 'visualstudio2022teamexplorer' `
     -ApplicationName 'Microsoft Visual Studio Team Explorer 2022' `
-    -Url 'https://download.visualstudio.microsoft.com/download/pr/95995f57-8355-4ff5-8d90-a7e1669fb3b3/41bb2a313012605f0ae454b707cc329f42a73b4b193d7a0b649d06371483c594/vs_TeamExplorer.exe' <# https://aka.ms/vs/17/release/vs_teamexplorer.exe #> `
-    -Checksum '41BB2A313012605F0AE454B707CC329F42A73B4B193D7A0B649D06371483C594' `
+    -Url 'https://download.visualstudio.microsoft.com/download/pr/b56fea77-2133-4e37-9404-fb00a1e401b8/fdd7c977399ef6546d5a2d5ef761dd0e1ccbb07721a8902a70e7ceaceb3eac7c/vs_TeamExplorer.exe' <# https://aka.ms/vs/17/release/vs_teamexplorer.exe #> `
+    -Checksum 'FDD7C977399EF6546D5A2D5EF761DD0E1CCBB07721A8902A70E7CEACEB3EAC7C' `
     -ChecksumType 'SHA256' `
     -InstallerTechnology 'WillowVS2017OrLater' `
     -Product 'TeamExplorer' `
