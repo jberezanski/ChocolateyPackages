@@ -1,8 +1,8 @@
 ﻿Install-VisualStudio `
     -PackageName 'visualstudio2022enterprise' `
     -ApplicationName 'Microsoft Visual Studio Enterprise 2022' `
-    -Url 'https://download.visualstudio.microsoft.com/download/pr/b56fea77-2133-4e37-9404-fb00a1e401b8/8046450f5ad531f9bca59cff71645e184864afb261096e0ba7e11d1b65a2d76c/vs_Enterprise.exe' <# https://aka.ms/vs/17/release/vs_enterprise.exe #> `
-    -Checksum '8046450F5AD531F9BCA59CFF71645E184864AFB261096E0BA7E11D1B65A2D76C' `
+    -Url 'https://download.visualstudio.microsoft.com/download/pr/818333a1-5ddd-4c7f-90ab-8c5c9d9fe944/4ef80d364ba0d554d7193e05d4937146d18e34851289868bbe5f8f903bfb5f54/vs_Enterprise.exe' <# https://aka.ms/vs/17/release/vs_enterprise.exe #> `
+    -Checksum '4EF80D364BA0D554D7193E05D4937146D18E34851289868BBE5F8F903BFB5F54' `
     -ChecksumType 'SHA256' `
     -InstallerTechnology 'WillowVS2017OrLater' `
     -Product 'Enterprise' `
