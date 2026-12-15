@@ -1,8 +1,8 @@
 ﻿Install-VisualStudio `
     -PackageName 'visualstudio2017buildtools' `
     -ApplicationName 'Microsoft Visual Studio Build Tools 2017' `
-    -Url 'https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/a4890f3557897a1414e9bc726bd4dd3f816be4938d8bcf8b451e47e3ea50d0a0/vs_BuildTools.exe' `
-    -Checksum 'A4890F3557897A1414E9BC726BD4DD3F816BE4938D8BCF8B451E47E3EA50D0A0' `
+    -Url 'https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/1cb07e136ec65e9984b7769dd9abc0f24a8bbafae00ff69ef87bf3ef69e59164/vs_BuildTools.exe' `
+    -Checksum '1CB07E136EC65E9984B7769DD9ABC0F24A8BBAFAE00FF69EF87BF3EF69E59164' `
     -ChecksumType 'SHA256' `
     -InstallerTechnology 'WillowVS2017OrLater' `
     -Product 'BuildTools' `

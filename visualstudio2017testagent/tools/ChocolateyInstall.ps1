@@ -1,8 +1,8 @@
 ﻿Install-VisualStudio `
     -PackageName 'visualstudio2017testagent' `
     -ApplicationName 'Microsoft Visual Studio Test Agent 2017' `
-    -Url 'https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/945a7126d43231fa0d9dcf1259cec877919ae0c4b210fe004eefac1b6a3ad123/vs_TestAgent.exe' `
-    -Checksum '945A7126D43231FA0D9DCF1259CEC877919AE0C4B210FE004EEFAC1B6A3AD123' `
+    -Url 'https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/b6293bfd816ba5153d8be9e4c6d952c200fd6c0eaa97a2f4fa5b44e0ac5a198f/vs_TestAgent.exe' `
+    -Checksum 'B6293BFD816BA5153D8BE9E4C6D952C200FD6C0EAA97A2F4FA5B44E0AC5A198F' `
     -ChecksumType 'SHA256' `
     -InstallerTechnology 'WillowVS2017OrLater' `
     -Product 'TestAgent' `
