@@ -1,8 +1,8 @@
 ﻿Install-VisualStudio `
     -PackageName 'visualstudio2019community' `
     -ApplicationName 'Microsoft Visual Studio Community 2019' `
-    -Url 'https://download.visualstudio.microsoft.com/download/pr/9dfa6103-935a-41ed-96c8-2c46a53e6e9b/b109803fe8582d937d27f82ab0d582ef870f0dbabb967c14323eee7c2f9cd45f/vs_Community.exe' <# https://aka.ms/vs/16/release/vs_community.exe #> `
-    -Checksum 'B109803FE8582D937D27F82AB0D582EF870F0DBABB967C14323EEE7C2F9CD45F' `
+    -Url 'https://download.visualstudio.microsoft.com/download/pr/496dcd09-a6c2-40f0-8750-230962bbf78c/4852d89b4805f2fc4dddcfd87ab21ff992196d878639aaa26819a0eb6d58d3c2/vs_Community.exe' <# https://aka.ms/vs/16/release/vs_community.exe #> `
+    -Checksum '4852D89B4805F2FC4DDDCFD87AB21FF992196D878639AAA26819A0EB6D58D3C2' `
     -ChecksumType 'SHA256' `
     -InstallerTechnology 'WillowVS2017OrLater' `
     -Product 'Community' `
